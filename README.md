@@ -37,7 +37,9 @@ naiyannoor@gmail.com//naiyan.noor@yahoo.co.uk**
 ### 🏆 GitHub Trophies
 <a href="https://github.com/ryo-ma/github-profile-trophy">
   <img width=1160 src="https://github-profile-trophy.vercel.app/?username=naiyannoor&column=10&theme=gruvbox&no-frame=true"/>
-</a>
+ </a>
+
+
 
 ## 🐍 Watch snake eating my github contributions
 ![snake gif](https://github.com/Naiyannoor/Naiyannoor/blob/output/github-contribution-grid-snake.svg)
