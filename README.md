@@ -161,9 +161,11 @@ naiyannoor@gmail.com//naiyan.noor@yahoo.co.uk**
 
 
 ## 📊 Github Activity Graph
-![Naiyan Noor's Graph](https://github-readme-activity-graph.vercel.app/graph?username=naiyannoor&custom_title=Naiyan%20Noor's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Significant-Gravitas/AutoGPT,madushadhanushka/github-readme&type=Date)](https://www.star-history.com/#Significant-Gravitas/AutoGPT&madushadhanushka/github-readme&Date)
 
 ## Achievements:
 [![@kochie's Holopin board](https://holopin.me/naiyannoor)](https://holopin.io/@naiyannoor)
+
 
 
