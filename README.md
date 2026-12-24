@@ -40,7 +40,7 @@ naiyannoor@gmail.com//naiyan.noor@yahoo.co.uk**
 
 
 ## Certificates & Acheivements
-<img width="200" src="https://github.com/naiyannoor/NaiyanNoor/blob/main/Image/google-ai-essentials.png">
+<img width="200" src="https://github.com/naiyannoor/NaiyanNoor/blob/main/Image/google-ai-essentials.png"><img width="200" src="https://github.com/naiyannoor/NaiyanNoor/blob/main/Logo/image.png">
     <a href="assets/google-ai-essentials.png">
 
 
