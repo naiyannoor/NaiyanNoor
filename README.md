@@ -155,17 +155,15 @@ naiyannoor@gmail.com//naiyan.noor@yahoo.co.uk**
 
 
 
-
-
-
-
-
 ## 📊 Github Activity Graph
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Significant-Gravitas/AutoGPT,madushadhanushka/github-readme&type=Date)](https://www.star-history.com/#Significant-Gravitas/AutoGPT&madushadhanushka/github-readme&Date)
-
 ## Achievements:
 [![@kochie's Holopin board](https://holopin.me/naiyannoor)](https://holopin.io/@naiyannoor)
+## My Github Status 
+<p align="center">
+<a href="https://github.com/NaiyanNoor/github-stats-card" alt="github-stats-card"><img width="960" src="https://stats-card.pages.dev/user?user=NaiyanNoor&layout=compact&theme=monokai"/></a>
+<br >
 
 
 
