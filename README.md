@@ -6,7 +6,7 @@
 <div>      
     <h1 align="center"? 
      <a href="https://git.io/typing-svg">  
-     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=40&pause=1000&width=435&lines=I'm+Naiyan+Noor+;Welcome+to+My+Github+Profile!" alt="Typing SVG" /></a>
+   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=36&pause=1000&width=435&lines=I'm+Naiyan+Noor+;Welcome+to+My+Github+Profile!" alt="Typing SVG" /></a>
     </a>
 
    </h1> 
