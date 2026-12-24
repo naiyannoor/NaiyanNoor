@@ -169,4 +169,14 @@ naiyannoor@gmail.com//naiyan.noor@yahoo.co.uk**
 <br >
 
 
+<table  style="right: 200px">
+    <tr>
+      <td align="center" style="width: 200px;">
+        <a href="https://github.com/NaiyanNoor">
+          <!--<img src="img/qrcode-for-xichuan.jpg" style="width: 130px;"><br>-->
+          <img src="https://gcore.jsdelivr.net/gh/Raray-chuan/Raray-chuan@main/img/qrcode-for-xichuan.jpg" style="width: 130px;"><br>
+          <sub>Subscription Account</sub>
+        </a><br>
+
+
 
